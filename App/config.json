@@ -1,0 +1,24 @@
+{
+	"URLs": [
+		{
+			"alias": "Production_3",
+			"scene": "../Scene/Production_3.3mx"
+		},
+		{
+			"alias": "Tile_p004_p004",
+			"scene": "../Scene/Data/Tile_p004_p004/Tile_p004_p004.3mxb"
+		},
+		{
+			"alias": "Tile_p004_p002",
+			"scene": "../Scene/Data/Tile_p004_p002/Tile_p004_p002.3mxb"
+		},
+		{
+			"alias": "Tile_p002_p002",
+			"scene": "../Scene/Data/Tile_p002_p002/Tile_p002_p002.3mxb"
+		},
+		{
+			"alias": "Tile_p000_p000",
+			"scene": "../Scene/Data/Tile_p000_p000/Tile_p000_p000.3mxb"
+		}
+	]
+}

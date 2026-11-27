@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>acute3d</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=0, minimum-scale=1.0, maximum-scale=1.0" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta name="msapplication-tap-highlight" content="no"/>
+  <link rel="icon" type="image/png" href="resource/acute3d/icon/logoBentleySmall.png" />
+
+  <!-- Tailwind CSS Engine -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom Viewer Extensions Stylesheet -->
+  <link rel="stylesheet" type="text/css" href="css/viewer-extensions.css?v=86" />
+  <link rel="stylesheet" type="text/css" href="css/tree-analyzer.css?v=86" />
+
+  <!-- Core Acute3D Engine & Three.js -->
+  <script type="text/javascript" src="script/acute3d.js?v=76"></script>
+  <script type="text/javascript">
+    // Safety polyfill for Acute3D mobile scroll container height method
+    if (window.qx && qx.ui && qx.ui.mobile && qx.ui.mobile.container && qx.ui.mobile.container.Scroll) {
+      if (!qx.ui.mobile.container.Scroll.prototype.setHeight) {
+        qx.ui.mobile.container.Scroll.prototype.setHeight = function (h) {
+          if (this.getContentElement()) {
+            this.getContentElement().style.height = (typeof h === 'number' ? h + 'px' : h);
+          }
+        };
+      }
+    }
+  </script>
+
+  <!-- Modular 3D Loader & View Extensions -->
+  <script type="text/javascript" src="script/las-loader.js?v=76"></script>
+  <script type="text/javascript" src="script/parsers.js?v=76"></script>
+  <script type="text/javascript" src="script/scene-loader.js?v=76"></script>
+  <script type="text/javascript" src="script/data-loader.js?v=76"></script>
+  <script type="text/javascript" src="script/view-slider.js?v=86"></script>
+  <script type="text/javascript" src="script/digital-twin-core.js?v=76"></script>
+  <script type="text/javascript" src="script/city-analysis.js?v=86"></script>
+  <script type="text/javascript" src="script/tree-analyzer.js?v=86"></script>
+</head>
+<body>
+</body>
+</html>

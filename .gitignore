@@ -1,0 +1,42 @@
+# Scene and large point cloud / raw 3D data
+Scene/
+*.las
+*.laz
+
+# Runtime projects output & caches
+projects/
+scratch/
+
+# Browser temporary data
+chrome_temp/
+
+# Runtime uploaded datasets
+uploads/
+
+# Python cache & databases
+__pycache__/
+*.pyc
+*.pyo
+*.duckdb
+*.duckdb.wal
+
+# Virtual environments
+.venv/
+venv/
+
+# Node dependencies
+node_modules/
+
+# IDE and editor settings
+.vscode/
+.idea/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+.DS_Store
+Thumbs.db
